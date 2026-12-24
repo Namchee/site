@@ -163,5 +163,10 @@ export const BOOKS = {
       author: 'Ryan Holiday',
       link: 'https://literal.club/book/the-obstacle-is-the-way-8ouzo',
     },
+    {
+      title: 'Designing Data-Intensive Applications',
+      author: 'Martin Kleppman',
+      link: 'https://literal.club/book/designing-data-intensive-applications-9u0jb',
+    },
   ],
 };
